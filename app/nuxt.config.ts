@@ -1,8 +1,11 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: [
+    modules: [
     '@nuxthub/core',
   ],
-  hub: {
+  compatibilityDate: '2025-07-15',
+  devtools: { enabled: true },
+   hub: {
     // 启用所有功能
     database: true,
     blob: true,
